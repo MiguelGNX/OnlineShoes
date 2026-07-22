@@ -1,0 +1,110 @@
+/* Asegúrate de que el body y html tengan 100% de ancho y sin márgenes */
+body {
+  background: #B5BEC6;
+ 
+ /*  background: -webkit-linear-gradient(to right, #414345, #232526);
+ 
+  background: linear-gradient(to right, #414345, #232526);
+  */
+  }
+.shared-styles{
+color: black;
+height: 40px;
+width: 20px;
+  }
+.first-container{
+display: flex;
+align-items: center;
+  justify-content: center;
+ width: 100%;
+ /* background-color: aqua; */
+}
+ .second-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ }
+
+  /* Estilo para el header para que ocupe toda la anchura */
+  .fondoHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Distribuye el contenido en los extremos */
+    background: #8e9eab;  /* fallback for old browsers */
+   /*  background: -webkit-linear-gradient(to right, #eef2f3, #8e9eab);  
+    background: linear-gradient(to right, #eef2f3, #8e9eab);  */
+    
+  
+  }
+  
+  /* Estilo opcional para el nav y los enlaces */
+  .desplegable ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .desplegable a {
+    text-decoration: none;
+    color: #ffffff;
+  }
+  
+  .desplegable a:hover {
+    text-decoration: underline;
+  }
+
+  .card {
+    position: relative;
+    display: block;
+    background-color: aqua;
+    border-radius: 50px;
+    border: 1px solid;
+    text-align: center;
+  }
+  
+   .card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .custom-card {
+    flex: 0 0 calc(33.333% - 20px); /* 33.333% para 3 cards por fila */
+    margin-bottom: 20px; /* Espacio entre filas */
+    box-sizing: border-box;
+}
+
+  .teniImg{
+    height: 200px;
+    width: 200px;
+    margin-top: 50px;
+  }
+  
+
+
+
+
+
+
+
+
+
+
+/* body{
+    background-color: rgb(128, 128, 128);
+}
+.fondoHeader{
+  background-color: black;
+  width: 100%;
+}
+
+.botonesDrawer{
+    flex-direction: column;
+    background-color: aqua;
+}
+
+li{
+    list-style: none;
+} */

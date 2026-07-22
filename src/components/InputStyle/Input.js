@@ -1,0 +1,17 @@
+import React from 'react';
+
+const inputStyle = {
+    border: '2px solid #3b82f6', // Tamaño y color de borde
+    borderRadius: '6px',
+    padding: '10px 14px',
+    outline: 'none',
+    width: '100%',
+    maxWidth: '250px'
+};
+
+// Este componente acepta todas las propiedades de un input normal (...props)
+const Input = (props) => {
+    return <input style={inputStyle} {...props} />;
+};
+
+export default Input;
