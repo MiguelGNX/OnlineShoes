@@ -2,6 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import AuthLayout from '../../components/AuthLayout/AuthLayout';
 import Input from '../../components/InputStyle/Input';
+import ButtonA from '../../components/ButtonA/ButtonA';
 const Login = () => {
     const navigate = useNavigate();
 
@@ -9,14 +10,18 @@ const Login = () => {
 
     return (
         <AuthLayout>
-            <h1>Bienvenido a mi aplicación</h1>
-            <p>INICIA SESION.</p>
+            {/* <h1>Bienvenido a mi aplicación</h1> */}
+            <p style={{ fontSize: '30px' }}>INICIA SESION.</p>
             
             <Input type="text" placeholder="Usuario" />
             
             <Input type="password" placeholder="Contraseña" />
             
-            <button type="submit" onClick={()=> navigate('/home')}>Iniciar Sesión</button>
+            <ButtonA onClick={() => navigate('/home')}>
+                Iniciar Sesión
+            </ButtonA>
+
+            {/* <button type="submit" onClick={()=> navigate('/home')}>Iniciar Sesión</button> */}
             
             {/* Al hacer clic, navega hacia la ruta configurada en Rutas.jsx */}
             <button type="button" onClick={() => navigate('/registro')}>
