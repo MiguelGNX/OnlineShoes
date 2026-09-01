@@ -1,6 +1,7 @@
 import React from 'react';
 
-const inputStyle = {
+// Exportamos la constante para mantener la reutilización de estilos
+export const inputStyle = {
     border: '2px solid #3b82f6', // Tamaño y color de borde
     borderRadius: '6px',
     padding: '10px 14px',

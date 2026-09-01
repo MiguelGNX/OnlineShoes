@@ -1,61 +1,9 @@
-/* import React from 'react';
-import { Modal, Box, Typography, Button, Divider } from '@mui/material';
-import ButtonA from '../ButtonA/ButtonA';
-
-const modalStyle = {
-    position: 'absolute',
-    top: '50%',
-    left: '50%',
-    transform: 'translate(-50%, -50%)',
-    width: 400,
-    bgcolor: 'background.paper',
-    borderRadius: '12px',
-    boxShadow: 24,
-    p: 4,
-    textAlign: 'center',
-    outline: 'none'
-};
-
-const TeniModal = ({ teni, onClose }) => {
-    return (
-        <Modal open={Boolean(teni)} onClose={onClose}>
-            <Box sx={modalStyle}>
-                {teni && (
-                    <>
-                        <Typography variant="h6" component="h2" style={{ fontWeight: 'bold' }}>
-                            {teni.nomTeni}
-                        </Typography>
-                        
-                        <Divider style={{ margin: '12px 0' }} />
-
-                        <div style={{ height: '200px', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-                            <img 
-                                src={teni.imgTeni} 
-                                alt={teni.nomTeni} 
-                                style={{ maxHeight: '100%', maxWidth: '100%', objectFit: 'contain' }} 
-                            />
-                        </div>
-
-                        <Typography sx={{ mt: 2 }} color="text.secondary">
-                            {teni.infoTeni}
-                        </Typography>
-
-                        <ButtonA onClick={onClose}>
-                            Cerrar
-                        </ButtonA>
-                    </>
-                )}
-            </Box>
-        </Modal>
-    );
-};
-
-export default TeniModal; */
-
-import React, { useState } from 'react';
+import React, { useState} from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Modal, Box, Typography, IconButton, Button, Chip } from '@mui/material';
 import { AiOutlineClose, AiOutlineShoppingCart } from 'react-icons/ai';
 import CustomButton from '../customDrawer/TemporaryDrawer';
+import ButtonA from '../ButtonA/ButtonA';
 
 // Estilo para un modal más amplio (dos columnas)
 const modalStyle = {
@@ -74,8 +22,10 @@ const modalStyle = {
 };
 
 const TeniModal = ({ teni, onClose }) => {
+    const navigate = useNavigate();
     const [activeImg, setActiveImg] = useState(0);
     const [selectedSize, setSelectedSize] = useState(null);
+    
 
     if (!teni) return null;
 
@@ -162,7 +112,7 @@ const TeniModal = ({ teni, onClose }) => {
                         </div>
 
                         {/* BOTÓN DE ACCIÓN PRINCIPAL */}
-                        <CustomButton 
+                        <ButtonA 
                             onClick={() => {
                                 if(!selectedSize) return alert('Por favor selecciona una talla');
                                 alert(`Agregado ${teni.nomTeni} Talla ${selectedSize} al carrito`);
@@ -171,9 +121,17 @@ const TeniModal = ({ teni, onClose }) => {
                             style={{ marginTop: 'auto', width: '100%' }}
                         >
                             <AiOutlineShoppingCart style={{ marginRight: '8px', fontSize: '1.2rem' }} />
-                            Agregar al Carrito
-                        </CustomButton>
+                            Agregar al Carritoooooo
+                        </ButtonA>
+
+                        <ButtonA 
+                            onClick={() => navigate('/pago')}
+                        >
+                            <AiOutlineShoppingCart style={{ marginRight: '8px', fontSize: '1.2rem' }} />
+                            Comprar Ahora
+                        </ButtonA>
                     </div>
+                    
 
                 </div>
             </Box>

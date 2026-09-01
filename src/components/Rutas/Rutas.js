@@ -3,6 +3,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Login from '../../pages/Login/Login';
 import HomePage from '../../pages/HomePage/HomePage';
 import RegisterUser from '../../pages/RegisterUser/RegisterUser';
+import ShoppingCart from '../../pages/ShoppingCart/ShoppingCart';
+import PayPage from '../../pages/PayPage/PayPage';
 
 const Rutas = () => {
     return (
@@ -13,10 +15,16 @@ const Rutas = () => {
                 
                 {/* Ruta de inicio o dashboard */}
                 <Route path="/home" element={<HomePage />} />
-                
-                {/* Si creas la pantalla de registro, la agregas aquí: */}
-                {/* <Route path="/registro" element={<Registro />} />  */}
+
+                {/* Ruta de registro de usuario */}
                 <Route path="/registro" element={<RegisterUser />} />
+
+                {/* Ruta de carrito de compras */}
+                <Route path="/carrito" element={<ShoppingCart />} />
+
+                {/*Ruta de pago*/}
+                <Route path="/pago" element={<PayPage />} />
+
             </Routes>
         </BrowserRouter>
     );
